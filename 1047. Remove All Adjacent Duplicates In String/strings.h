@@ -1,0 +1,15 @@
+void string_copy(const char *source, char *destenation);
+void string_scan(char *str);
+void string_print(char *str);
+void string_reverse(char *str, int start, int end);
+int string_compare(const char *str1, const char *str2);
+int string_length(const char* str);
+void int_to_string(int num, char *str);
+int string_to_int(char *str);
+void float_to_string(float num, char reslution, char *str);
+char *int_to_Hex(int num);
+char char_to_lower(char x);
+char char_to_upper(char x);
+int removeSpaces(char *str);
+void str_erase_char(char* str, unsigned int pos, unsigned int n);
+int strStr(char *haystack, char *needle);

@@ -1,0 +1,9 @@
+you are given a string like that "26 2 1 24"
+consist of numbers seprated by spaces , write a c function
+to sum up these numbers in decimal format.
+
+Ex: input: "26 2 1 24"
+    output: 53
+    process: 26 + 2 + 1 + 24 = 53
+
+function prototype: int Sumup(char* str);

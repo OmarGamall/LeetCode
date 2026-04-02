@@ -1,0 +1,11 @@
+write a c function to modify any string to make it doesnt have many spaces
+Example1: 
+    input: "example   good a"
+    output: "example good a"
+
+Example2: 
+    input: "  world hello  "
+    output: "world hello"
+
+
+
